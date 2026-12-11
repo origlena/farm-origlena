@@ -1,0 +1,6 @@
+{
+  "name": "Farm Origlena",
+  "description": "The Intelligence Behind Every Harvest. A farmer-first AgriTech platform foundation piloted in Harirampur, Dakshin Dinajpur, West Bengal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

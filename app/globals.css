@@ -1,0 +1,89 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --color-forest: #183B2E;
+  --color-forest-deep: #112B21;
+  --color-rice: #F4F1E7;
+  --color-rice-deep: #EAE5D6;
+  --color-gold: #D5A64A;
+  --color-terracotta: #C46B45;
+  --color-sage: #A8B89B;
+  --color-ink: #252D28;
+  --color-ink-muted: #525E57;
+  --color-hairline: #DED9CA;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-bengali: var(--font-noto-bengali), var(--font-inter), ui-sans-serif, sans-serif;
+  --font-devanagari: var(--font-noto-devanagari), var(--font-inter), ui-sans-serif, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F4F1E7;
+    color: #252D28;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html[data-lang="bn"] {
+    font-family: var(--font-bengali);
+  }
+
+  html[data-lang="hi"] {
+    font-family: var(--font-devanagari);
+  }
+
+  body {
+    background-color: #F4F1E7;
+    color: #252D28;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #183B2E;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Restrained architectural crop-row hairline motif for diagrams & bands */
+.crop-row-grid {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 27px,
+    rgba(24, 59, 46, 0.055) 27px,
+    rgba(24, 59, 46, 0.055) 28px
+  );
+}
+
+.crop-row-grid-dark {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 27px,
+    rgba(168, 184, 155, 0.08) 27px,
+    rgba(168, 184, 155, 0.08) 28px
+  );
+}
